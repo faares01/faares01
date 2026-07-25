@@ -1,0 +1,13 @@
+<svg width="1180" height="430" viewBox="0 0 1180 430" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#070709"/><stop offset="1" stop-color="#0a0a0e"/></linearGradient><linearGradient id="line" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}.t{font-size:10px;letter-spacing:2px;fill:#666672}.h{font-size:17px;font-weight:700;fill:#ededf0}.s{font-size:12px;fill:#858590}.k{font-size:11px;letter-spacing:1.3px;fill:#a7a7b0}</style>
+<rect x="1" y="1" width="1178" height="428" rx="26" fill="url(#bg)" stroke="#fff" stroke-opacity=".07"/><text x="40" y="48" class="m t">04 / PROJECTS</text><text x="1110" y="48" text-anchor="end" class="m t">SELECTED PROCESSES</text><rect x="40" y="72" width="1100" height="1" fill="url(#line)"/>
+
+<rect x="45" y="100" width="520" height="132" rx="18" fill="#fff" fill-opacity=".025" stroke="#fff" stroke-opacity=".06"/><text x="70" y="129" class="m t">PID 001 / PREPARING</text><text x="70" y="163" class="m h">FAA STORE</text><text x="70" y="191" class="m s">apps, tools &amp; digital things made to be useful.</text><text x="526" y="207" text-anchor="end" class="m k">faaa.space/store/  ↗</text>
+
+<rect x="615" y="100" width="520" height="132" rx="18" fill="#fff" fill-opacity=".025" stroke="#fff" stroke-opacity=".06"/><text x="640" y="129" class="m t">PID 002 / RUNNING</text><text x="640" y="163" class="m h">STAR BOT</text><text x="640" y="191" class="m s">discord automation, systems &amp; community tools.</text><text x="1096" y="207" text-anchor="end" class="m k">discord.gg/gNHffCHAnA  ↗</text>
+
+<rect x="45" y="258" width="1090" height="120" rx="18" fill="#fff" fill-opacity=".025" stroke="#fff" stroke-opacity=".06"/><text x="70" y="289" class="m t">PID 003 / ONLINE</text><text x="70" y="326" class="m h">FAAA.SPACE</text><text x="70" y="353" class="m s">a quiet corner of the internet.</text><text x="1096" y="350" text-anchor="end" class="m k">faaa.space  ↗</text>
+
+<circle cx="538" cy="123" r="3" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="1108" cy="123" r="3" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="1108" cy="281" r="3" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+</svg>

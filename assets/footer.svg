@@ -1,0 +1,9 @@
+<svg width="1180" height="210" viewBox="0 0 1180 210" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#060608"/><stop offset=".5" stop-color="#09090d"/><stop offset="1" stop-color="#060608"/></linearGradient><linearGradient id="l" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}.a{font-size:20px;font-weight:700;letter-spacing:3px;fill:#e6e6ea}.b{font-size:12px;letter-spacing:1.4px;fill:#73737e}.c{font-size:10px;letter-spacing:2px;fill:#51515a}</style>
+<rect x="1" y="1" width="1178" height="208" rx="25" fill="url(#bg)" stroke="#fff" stroke-opacity=".065"/><rect x="160" y="56" width="860" height="1" fill="url(#l)"/>
+<text x="590" y="100" text-anchor="middle" class="m a">NOTHING LEFT TO LOAD.</text>
+<text x="590" y="132" text-anchor="middle" class="m b">you found the part nobody was supposed to scroll to.</text>
+<text x="590" y="174" text-anchor="middle" class="m c">END / FAA</text>
+<rect x="844" y="117" width="7" height="16" rx="1" fill="#aaaab4"><animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/></rect>
+</svg>

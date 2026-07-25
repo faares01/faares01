@@ -1,0 +1,50 @@
+<svg width="1180" height="470" viewBox="0 0 1180 470" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1180" y2="470">
+      <stop stop-color="#070709"/><stop offset=".52" stop-color="#0a0a0e"/><stop offset="1" stop-color="#060608"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="name" x1="50" y1="120" x2="520" y2="260">
+      <stop stop-color="#fff"><animate attributeName="stop-color" values="#ffffff;#b9b9c6;#ffffff" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset=".55" stop-color="#bdbdca"><animate attributeName="stop-color" values="#bdbdca;#ffffff;#8e8e9b;#bdbdca" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#72727e"/>
+    </linearGradient>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".018"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1178" height="468" rx="30"/></clipPath>
+  </defs>
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}.tiny{font-size:10px;letter-spacing:2.1px;fill:#686874}.small{font-size:12px;letter-spacing:1.1px;fill:#9a9aa5}.norm{font-size:14px;fill:#d0d0d6}
+  </style>
+  <rect x="1" y="1" width="1178" height="468" rx="30" fill="url(#bg)" stroke="#fff" stroke-opacity=".07"/>
+  <rect x="1" y="1" width="1178" height="468" rx="30" fill="url(#grid)"/>
+  <circle cx="42" cy="42" r="4" fill="#fff" filter="url(#glow)"><animate attributeName="opacity" values=".25;1;.25" dur="2.3s" repeatCount="indefinite"/></circle>
+  <text x="58" y="47" class="m tiny">FAA / PROFILE</text>
+  <text x="1000" y="47" class="m tiny">SOMEWHERE ONLINE</text>
+  <circle cx="1137" cy="42" r="3.5" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></circle>
+  <rect x="40" y="70" width="1100" height="1" fill="url(#fade)"/>
+
+  <text x="65" y="127" class="m tiny">00 / HELLO INTERNET</text>
+  <text x="62" y="227" class="m" font-size="104" font-weight="800" letter-spacing="-8" fill="url(#name)">FAA.</text>
+  <text x="69" y="268" class="m" font-size="15" letter-spacing="3" fill="#afafba">FARES ALMORI</text>
+  <text x="68" y="321" class="m" font-size="18" fill="#e4e4e8">making tiny weird things</text>
+  <text x="68" y="349" class="m" font-size="18" fill="#8e8e99">for the internet.</text>
+  <rect x="279" y="334" width="9" height="19" rx="1" fill="#cfcfd5"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.4;.41;.9;1" dur="1.2s" repeatCount="indefinite"/></rect>
+
+  <rect x="690" y="105" width="424" height="282" rx="20" fill="#fff" fill-opacity=".025" stroke="#fff" stroke-opacity=".065"/>
+  <circle cx="720" cy="134" r="3" fill="#fff" opacity=".32"/><circle cx="733" cy="134" r="3" fill="#fff" opacity=".18"/><circle cx="746" cy="134" r="3" fill="#fff" opacity=".1"/>
+  <text x="1079" y="138" text-anchor="end" class="m tiny">faa.session</text><rect x="714" y="157" width="376" height="1" fill="url(#fade)"/>
+  <text x="720" y="194" class="m small">faa@internet:~$</text><text x="852" y="194" class="m norm">whoami</text>
+  <text x="720" y="230" class="m norm">Fares Almori / FAA</text>
+  <text x="720" y="270" class="m tiny">CURRENT STATUS</text>
+  <circle cx="725" cy="297" r="4" fill="#fff" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+  <g class="m norm">
+    <text x="740" y="302">building something<animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;.20;.24;.99;1" dur="10s" repeatCount="indefinite"/></text>
+    <text x="740" y="302" opacity="0">probably fixing something<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.24;.28;.45;.49;1" dur="10s" repeatCount="indefinite"/></text>
+    <text x="740" y="302" opacity="0">adding one more feature<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.49;.53;.70;.74;1" dur="10s" repeatCount="indefinite"/></text>
+    <text x="740" y="302" opacity="0">somehow still coding<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.74;.78;.96;1" dur="10s" repeatCount="indefinite"/></text>
+  </g>
+  <text x="720" y="346" class="m tiny">LOCATION</text><text x="803" y="346" class="m small">somewhere on the internet</text>
+  <text x="67" y="422" class="m tiny">MUSIC ON</text><text x="171" y="422" class="m tiny">/</text><text x="189" y="422" class="m tiny">TOO MANY TABS OPEN</text><text x="1112" y="422" text-anchor="end" class="m tiny">FAA — 2026</text>
+  <g clip-path="url(#clip)" opacity=".075"><rect x="25" y="-70" width="1130" height="55" fill="url(#fade)"><animate attributeName="y" from="-70" to="520" dur="8s" repeatCount="indefinite"/></rect></g>
+</svg>

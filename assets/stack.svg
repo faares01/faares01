@@ -1,0 +1,24 @@
+<svg width="1180" height="390" viewBox="0 0 1180 390" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1180" y2="390"><stop stop-color="#08080a"/><stop offset=".5" stop-color="#0b0b0f"/><stop offset="1" stop-color="#070709"/></linearGradient>
+<linearGradient id="line" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="g" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="clip"><rect x="38" y="0" width="1104" height="390" rx="26"/></clipPath>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#fff" stroke-opacity=".018" fill="none"/></pattern>
+<g id="build">
+<text x="0" y="24">JAVASCRIPT</text><text x="142" y="24">HTML / CSS</text><text x="270" y="24">CHROME EXTENSIONS</text><text x="490" y="24">WEBXR</text><text x="580" y="24">RESPONSIVE UI</text><text x="735" y="24">WEB APPS</text><text x="845" y="24">DESKTOP TOOLS</text><text x="1000" y="24">FRONTEND</text>
+</g>
+<g id="back"><text x="0" y="24">NODE.JS</text><text x="105" y="24">PYTHON</text><text x="200" y="24">FLASK</text><text x="280" y="24">DISCORD API</text><text x="420" y="24">REST API</text><text x="530" y="24">GRAPHQL</text><text x="645" y="24">WEBSOCKETS</text><text x="785" y="24">OAUTH 2.0</text><text x="910" y="24">SQL</text><text x="975" y="24">AUTOMATION</text></g>
+<g id="sys"><text x="0" y="24">NHOST</text><text x="90" y="24">POSTGRESQL</text><text x="220" y="24">GIT</text><text x="280" y="24">GITHUB</text><text x="380" y="24">GITHUB PAGES</text><text x="535" y="24">GITHUB ACTIONS</text><text x="705" y="24">NPM</text><text x="765" y="24">JSON</text><text x="835" y="24">VS CODE</text><text x="945" y="24">APIS</text></g>
+</defs>
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}.title{font-size:16px;font-weight:700;letter-spacing:2px;fill:#f5f5f7}.label{font-size:10px;font-weight:600;letter-spacing:2.3px;fill:#6e6e78}.ticker{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;font-weight:600;letter-spacing:1.2px;fill:#cfcfd6}.foot{font-size:10px;letter-spacing:1.5px;fill:#55555e}</style>
+<rect x="1" y="1" width="1178" height="388" rx="28" fill="url(#bg)" stroke="#fff" stroke-opacity=".07"/><rect x="1" y="1" width="1178" height="388" rx="28" fill="url(#grid)"/>
+<circle cx="45" cy="46" r="4" fill="#fff" filter="url(#g)"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle><text x="62" y="52" class="m title">03 / I USE</text><circle cx="1022" cy="47" r="3" fill="#a8a8b3"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle><text x="1035" y="51" class="m label">STACK ONLINE</text><rect x="39" y="76" width="1102" height="1" fill="url(#line)"/>
+<g clip-path="url(#clip)" class="ticker">
+<text x="40" y="108" class="m label">BUILD / 01</text><g transform="translate(40 122)"><g><use href="#build"/><use href="#build" x="1180"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="24s" repeatCount="indefinite"/></g></g>
+<text x="40" y="190" class="m label">BACKEND / 02</text><g transform="translate(40 204)"><g><use href="#back"/><use href="#back" x="1180"/><animateTransform attributeName="transform" type="translate" from="-1180 0" to="0 0" dur="28s" repeatCount="indefinite"/></g></g>
+<text x="40" y="272" class="m label">SYSTEM / 03</text><g transform="translate(40 286)"><g><use href="#sys"/><use href="#sys" x="1180"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="32s" repeatCount="indefinite"/></g></g>
+</g>
+<text x="40" y="364" class="m foot">things keeping the ideas alive.</text><text x="1140" y="364" text-anchor="end" class="m foot">FAA / TOOLBOX</text>
+<rect x="25" y="70" width="1130" height="35" fill="url(#line)" opacity=".07"><animate attributeName="y" values="70;340;70" dur="9s" repeatCount="indefinite"/></rect>
+</svg>
